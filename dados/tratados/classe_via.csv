@@ -1,0 +1,6 @@
+cod_classe,tag_osm,descricao
+1,trunk,Via troncal (rodovia arterial de grande capacidade)
+2,primary,Via primaria (rodovia ou avenida principal)
+3,secondary,Via secundaria (ligacao regional)
+4,tertiary,Via terciaria (ligacao local entre localidades e bairros)
+5,motorway,Autoestrada (via expressa com controle de acesso)

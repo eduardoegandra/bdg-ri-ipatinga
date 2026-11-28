@@ -1,0 +1,8 @@
+cod_tipo,categoria,descricao,regra_osm
+1,EDUCACAO,Escola (ensino fundamental e/ou medio),amenity=school
+2,EDUCACAO,Educacao infantil (creche / pre-escola),amenity=kindergarten
+3,EDUCACAO,Ensino superior ou tecnico,amenity=university | amenity=college
+4,SAUDE,Hospital,amenity=hospital | healthcare=hospital
+5,SAUDE,"Clinica, posto ou unidade basica de saude",amenity=clinic | healthcare=clinic | healthcare=centre
+6,SAUDE,Consultorio medico ou odontologico,amenity=doctors | amenity=dentist
+7,SAUDE,Farmacia,amenity=pharmacy
