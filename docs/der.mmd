@@ -1,0 +1,54 @@
+erDiagram
+    regiao_imediata ||--o{ municipio : "cod_rgi"
+    municipio ||--o{ equipamento : "cod_ibge (+ ST_Intersects)"
+    municipio ||--o{ trecho_viario : "cod_ibge (+ ST_Intersection)"
+    tipo_equipamento ||--o{ equipamento : "cod_tipo"
+    classe_via ||--o{ trecho_viario : "cod_classe"
+
+    regiao_imediata {
+        integer cod_rgi PK
+        varchar nome
+    }
+    municipio {
+        integer cod_ibge PK
+        varchar nome
+        char uf
+        integer cod_rgi FK
+        numeric area_km2
+        integer populacao_2022
+        geometry geom "MultiPolygon 4674"
+    }
+    tipo_equipamento {
+        smallint cod_tipo PK
+        varchar categoria
+        varchar descricao
+        varchar regra_osm
+    }
+    equipamento {
+        integer id_equipamento PK
+        varchar osm_tipo
+        bigint osm_id
+        varchar nome
+        smallint cod_tipo FK
+        integer cod_ibge FK
+        varchar operador
+        varchar logradouro
+        geometry geom "Point 4674"
+    }
+    classe_via {
+        smallint cod_classe PK
+        varchar tag_osm
+        varchar descricao
+    }
+    trecho_viario {
+        integer id_trecho PK
+        bigint osm_id
+        smallint cod_classe FK
+        varchar ref
+        varchar nome
+        varchar jurisdicao
+        varchar superficie
+        integer cod_ibge FK
+        numeric extensao_km
+        geometry geom "MultiLineString 4674"
+    }
