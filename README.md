@@ -2,7 +2,10 @@
 
 Base de dados geográficos para PostGIS. Ela reúne os **44 municípios** da Região Geográfica Intermediária de Ipatinga, que inclui João Monlevade, Ipatinga, Coronel Fabriciano, Timóteo e Caratinga, os **equipamentos de saúde e educação** mapeados no OpenStreetMap e as **vias principais** da região. O objetivo é apoiar análises de acessibilidade espacial a serviços públicos.
 
-Trabalho da disciplina CSI803 (Banco de Dados Geográficos), DECSI/UFOP.
+## Integrantes do grupo
+
+- **Disciplina:** CSI803 – Banco de Dados Geográficos (DECSI/UFOP)
+- **Alunos:** Eduardo E. Gandra, Livia M. Gandra, Tiago Henrique e Luis Gustavo
 
 | Tabela | Geometria | SRID | Registros |
 |---|---|---|---|
@@ -139,4 +142,4 @@ O arquivo [`sql/consultas.sql`](sql/consultas.sql) traz:
 
 ## Como citar
 
-> GANDRA, Eduardo. **Saúde, educação e malha viária da Região Geográfica Intermediária de Ipatinga (MG)**: base de dados geográficos, versão 1.0. CSI803 – Banco de Dados Geográficos, DECSI/UFOP, 2026. Disponível em: <https://github.com/eduardoegandra/bdg-ri-ipatinga>. Dados de IBGE (malha municipal, Censo 2022) e © contribuidores do OpenStreetMap (ODbL 1.0), coletados em 27/11/2026.
+> GANDRA, Eduardo E.; GANDRA, Livia M.; HENRIQUE, Tiago; GUSTAVO, Luis. **Saúde, educação e malha viária da Região Geográfica Intermediária de Ipatinga (MG)**: base de dados geográficos, versão 1.0. CSI803 – Banco de Dados Geográficos, DECSI/UFOP, 2026. Disponível em: <https://github.com/eduardoegandra/bdg-ri-ipatinga>. Dados de IBGE (malha municipal, Censo 2022) e © contribuidores do OpenStreetMap (ODbL 1.0), coletados em 27/11/2026.
