@@ -1,0 +1,45 @@
+{
+  "regiao_intermediaria": 3105,
+  "bbox_overpass": "-20.2061,-43.4449,-18.8855,-41.5509",
+  "consultas_overpass": {
+    "equipamentos": "[out:json][timeout:300][bbox:-20.2061,-43.4449,-18.8855,-41.5509];\n(\n  nwr[\"amenity\"~\"^(school|kindergarten|college|university|hospital|clinic|doctors|dentist|pharmacy)$\"];\n  nwr[\"healthcare\"~\"^(centre|hospital|clinic)$\"];\n);\nout center tags;",
+    "vias": "[out:json][timeout:300][bbox:-20.2061,-43.4449,-18.8855,-41.5509];\nway[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary)$\"];\nout geom tags;"
+  },
+  "requisicoes": [
+    {
+      "arquivo": "ibge_localidades_municipios.json",
+      "url": "https://servicodados.ibge.gov.br/api/v1/localidades/regioes-intermediarias/3105/municipios",
+      "metodo": "GET",
+      "coletado_em": "2026-11-27T23:41:23+00:00",
+      "bytes": 19330
+    },
+    {
+      "arquivo": "ibge_malha_municipios.geojson",
+      "url": "https://servicodados.ibge.gov.br/api/v3/malhas/regioes-intermediarias/3105?formato=application%2Fvnd.geo%2Bjson&intrarregiao=municipio&qualidade=maxima",
+      "metodo": "GET",
+      "coletado_em": "2026-11-27T23:41:24+00:00",
+      "bytes": 320164
+    },
+    {
+      "arquivo": "ibge_sidra_4709_populacao_2022.json",
+      "url": "https://apisidra.ibge.gov.br/values/t/4709/n6/3100500,3102209,3103009,3106002,3106309,3107802,3108800,3109253,3113404,3119401,3120003,3121803,3122504,3123858,3129301,3130556,3130903,3131158,3131307,3135001,3136108,3136207,3140308,3141702,3144359,3144706,3149952,3150158,3150539,3154002,3155702,3157252,3158953,3159357,3160959,3161007,3161908,3162609,3163409,3164472,3168705,3170057,3170578,3171154/v/93/p/2022",
+      "metodo": "GET",
+      "coletado_em": "2026-11-27T23:41:24+00:00",
+      "bytes": 11815
+    },
+    {
+      "arquivo": "osm_equipamentos.json",
+      "url": "https://overpass-api.de/api/interpreter",
+      "metodo": "POST",
+      "coletado_em": "2026-11-27T23:42:05+00:00",
+      "bytes": 208952
+    },
+    {
+      "arquivo": "osm_vias.json",
+      "url": "https://overpass-api.de/api/interpreter",
+      "metodo": "POST",
+      "coletado_em": "2026-11-27T23:43:49+00:00",
+      "bytes": 17048858
+    }
+  ]
+}
